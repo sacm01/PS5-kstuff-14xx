@@ -1,0 +1,14 @@
+
+{
+  "name": "SACM - Kstuff 14.xx",
+  "payloads": [
+    {
+      "name": "Kstuff-NG 14.xx",
+      "filename": "kstuff-14xx.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+      "description": "Official EchoStretch Kstuff-NG payload for PS5 firmware 14.00 to 14.42.",
+      "version": "v1.06",
+      "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002"
+    }
+  ]
+}
